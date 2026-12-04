@@ -106,7 +106,7 @@ nav a:hover{
     transition: 0.2s;
 }
 .kpi-card:hover {
-    bored-color: #438cff;
+    border-color: #438cff;
     transform: translateY(-3px);
 }
 
